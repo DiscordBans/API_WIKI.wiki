@@ -1,0 +1,59 @@
+//TODO: Bla bla bla and how 2 get key
+
+## Endpoints
+Below a list of the endpoints, their descriptions, parameters and responses.
+
+***
+
+### /isBanned
+**Description**: Main endpoint, will return a JSONObject pointing out if the user is globally banned.<br>
+**Request Type**: **GET**<br>
+**Arguments**: [**R**] = Required | [**O**] = Optional<br>
+&nbsp; [**R**] `Id` -> A Discord Id for the user or guild you want to look up.<br>
+&nbsp; [**R**] `Type` -> The type of the id (Either `Guild` or `User`).<br>
+**Example Request**: `https://api.discordbans.com/isBanned?Id=87166524837613568&Type=User`<br>
+**Example Response**:
+```json
+{
+  "Id": "87166524837613568",
+  "Type": "User",
+  "Banned": false,
+  "ValidReports": 1,
+  "Severity": 4,
+  "Entries": [
+    {
+      "UUID": "3a308d62-9b68-4962-b00f-f6e3b0bf0fb5",
+      "Reported": "87166524837613568",
+      "Reason": "Testing the API too much",
+      "Admin": "145783251582189568",
+      "State": "Approved",
+      "Severity": "HIGHEST"
+    }
+  ]
+}
+```
+
+***
+
+### /getReports
+**Description**: This endpoint will return a JSONArray containing all reports for that id.
+**Request Type**: **GET**<br>
+**Arguments**: [**R**] = Required | [**O**] = Optional<br>
+&nbsp; [**R**] `Id` -> A Discord Id for the user or guild you want to look up.<br>
+&nbsp; [**R**] `Type` -> The type of the id (Either `Guild` or `User`).<br>
+&nbsp; [**O**] `State` -> The state of the report (Can be: `Approved`, `Waiting` or `Denied`)<br>
+&nbsp; [**O**] `Severity` -> The severity it got (Can be: `Highest`, `High`, `Normal`, `Low` or `None`)<br>
+**Example Request**: `https://api.discordbans.com/getReports?Id=87166524837613568&Type=User&State=Approved&Severity=Highest`<br>
+**Example Response**:
+```json
+[
+  {
+    "UUID": "3a308d62-9b68-4962-b00f-f6e3b0bf0fb5",
+    "Reported": "87166524837613568",
+    "Reason": "Testing the API too much",
+    "Admin": "145783251582189568",
+    "State": "Approved",
+    "Severity": "HIGHEST"
+  }
+]
+```
