@@ -8,7 +8,7 @@ Below a list of the endpoints, their descriptions, parameters and responses.
 ### /isBanned
 **Description**: Main endpoint, will return a JSONObject pointing out if the user is globally banned.<br>
 **Request Type**: **GET**<br>
-**ADMIN ENDPOINT**: No.
+**ADMIN ENDPOINT**: No.<br>
 **Arguments**: [**R**] = Required | [**O**] = Optional<br>
 &nbsp; [**R**] `Id` -> A Discord Id for the user or guild you want to look up.<br>
 &nbsp; [**R**] `Type` -> The type of the id (Either `Guild` or `User`).<br>
@@ -40,7 +40,7 @@ https://api.discordbans.com/isBanned?Id=87166524837613568&Type=User
 ### /getReports
 **Description**: This endpoint will return a JSONArray containing all reports for that id.
 **Request Type**: **GET**<br>
-**ADMIN ENDPOINT**: No.
+**ADMIN ENDPOINT**: No.<br>
 **Arguments**: [**R**] = Required | [**O**] = Optional<br>
 &nbsp; [**R**] `Id` -> A Discord Id for the user or guild you want to look up.<br>
 &nbsp; [**R**] `Type` -> The type of the id (Either `Guild` or `User`).<br>
@@ -67,7 +67,7 @@ https://api.discordbans.com/getReports?Id=87166524837613568&Type=User&State=Appr
 ### /addReport
 **Description**: This endpoint is used to add a report.<br>
 **Request Type**: **POST**<br>
-**ADMIN ENDPOINT**: No.
+**ADMIN ENDPOINT**: No.<br>
 **Arguments**: [**R**] = Required | [**O**] = Optional<br>
 &nbsp; [**R**] `Id` -> A Discord Id for the user or guild you want to look up.<br>
 &nbsp; [**R**] `Type` -> The type of the id (Either `Guild` or `User`).<br>
@@ -97,7 +97,7 @@ POST Params:
 ### /updateReport
 **Description**: This endpoint is used to update reports.<br>
 **Request Type**: **POST**<br>
-**ADMIN ENDPOINT**: Yes.
+**ADMIN ENDPOINT**: Yes.<br>
 **Arguments**: [**R**] = Required | [**O**] = Optional<br>
 &nbsp; [**R**] `UUID` -> The report's UUID.<br>
 &nbsp; [**O**] `Reason` -> The new reason of the report (Often should contain proof).<br>
