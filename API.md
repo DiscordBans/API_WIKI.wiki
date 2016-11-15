@@ -57,9 +57,7 @@ https://api.discordbans.com/getReports?Id=87166524837613568&Type=User&State=Appr
 ```json
 [
   {
-    "id": "1",
     "uuid": "3a308d62-9b68-4962-b00f-f6e3b0bf0fb5",
-    "submitter": "119482224713269248",
     "reported": "87166524837613568",
     "reason": "Testing the API too much",
     "admin": "145783251582189568",
