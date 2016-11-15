@@ -5,8 +5,6 @@ Temp testing key: `36e6cd13264d42189f58e7d147d8342b`. (Send a HEADER called API 
 ## Endpoints
 Below a list of the endpoints, their descriptions, parameters and responses.
 
-***
-
 ### /isBanned
 **Description**: Main endpoint, will return a JSONObject pointing out if the user is globally banned.<br>
 **Request Type**: **GET**<br>
@@ -38,8 +36,6 @@ https://api.discordbans.com/isBanned?Id=87166524837613568&Type=User
 }
 ```
 
-***
-
 ### /getReports
 **Description**: This endpoint will return a JSONArray containing all reports for that id.
 **Request Type**: **GET**<br>
@@ -65,8 +61,6 @@ https://api.discordbans.com/getReports?Id=87166524837613568&Type=User&State=Appr
   }
 ]
 ```
-
-***
 
 ### /addReport
 **Description**: This endpoint is used to add a report.<br>
