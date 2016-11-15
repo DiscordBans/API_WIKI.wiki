@@ -15,12 +15,12 @@ The following Data Types are used in both request and reply from and to the api.
 
 ### Type:
 **Description**: The Type field represents the object type of the query and is mandatory on almost all endpoints. A type of GUILD represents a GUILD, indicating that the ID field sent is a GUILD and not a USER.<br>
-**Always Required**: Yes.<br>
+**Always Required**: Yes. (On non-admin endpoints)<br>
 **Possible Values**: `GUILD` or `USER`.
 
 ### Id:
 **Description**: This field represents the ID of the user/guild you want to get information about. This is a DISCORD SNOWFLAKE ID of the user/guild.<br>
-**Always Required**: Yes.<br>
+**Always Required**: Yes. (On non-admin endpoints)<br>
 **Possible Values**: Discord Snowflake Id
 
 ## Reply Data Types
@@ -35,5 +35,5 @@ The following data types are only used on replies coming from the API.
 **Possible Values**: `true` or `false`. (This is a boolean).
 
 ### Submitter:
-**Description**: This field contains the user id of the person who created the report, 99% of the time this will be the id of the API-key owner. Reports made from the website will have this changed to the respective reporting user id. Please note that this field is hidden and will only appear when you create a report.<br>
+**Description**: This field contains the user id of the person who created the report, 99% of the time this will be the id of the API-key owner. Reports made from the website will have this changed to the respective reporting user id. Please note that this field is hidden for non-admin keys and should only appear when you create or update a report.<br>
 **Possible Values**: Discord Snowflake Id
