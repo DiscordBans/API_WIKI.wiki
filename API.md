@@ -37,6 +37,8 @@ https://api.discordbans.com/isBanned?Id=87166524837613568&Type=User
 }
 ```
 
+***
+
 ### /getReports
 **Description**: This endpoint will return a JSONArray containing all reports for that id.
 **Request Type**: **GET**<br>
@@ -63,6 +65,8 @@ https://api.discordbans.com/getReports?Id=87166524837613568&Type=User&State=Appr
   }
 ]
 ```
+
+***
 
 ### /addReport
 **Description**: This endpoint is used to add a report.<br>
@@ -93,6 +97,8 @@ POST Params:
   "severity": "NONE"
 }
 ```
+
+***
 
 ### /updateReport
 **Description**: This endpoint is used to update reports.<br>
