@@ -14,7 +14,11 @@ Below a list of the endpoints, their descriptions, parameters and responses.
 &nbsp; [**R**] `Type` -> The type of the id (Either `Guild` or `User`).<br>
 **Example Request**:
 ```SQL
-https://api.discordbans.com/isBanned?Id=87166524837613568&Type=User
+https://api.discordbans.com/isBanned
+
+GET Params:
+  ?Id=87166524837613568
+  &Type=User
 ```
 **Example Response**:
 ```json
@@ -50,7 +54,13 @@ https://api.discordbans.com/isBanned?Id=87166524837613568&Type=User
 &nbsp; [**O**] `Severity` -> The severity it got (Can be: `Highest`, `High`, `Normal`, `Low` or `None`)<br>
 **Example Request**:
 ```SQL
-https://api.discordbans.com/getReports?Id=87166524837613568&Type=User&State=Approved&Severity=Highest
+https://api.discordbans.com/getReports
+
+GET Params:
+  ?Id=87166524837613568
+  &Type=User
+  &State=Approved
+  &Severity=Highest
 ```
 **Example Response**:
 ```json
