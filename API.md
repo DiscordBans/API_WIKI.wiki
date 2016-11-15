@@ -66,3 +66,34 @@ https://api.discordbans.com/getReports?Id=87166524837613568&Type=User&State=Appr
   }
 ]
 ```
+
+***
+
+### /addReport
+**Description**: This endpoint is used to add a report.
+**Request Type**: **POST**<br>
+**Arguments**: [**R**] = Required | [**O**] = Optional<br>
+&nbsp; [**R**] `Id` -> A Discord Id for the user or guild you want to look up.<br>
+&nbsp; [**R**] `Type` -> The type of the id (Either `Guild` or `User`).<br>
+&nbsp; [**R**] `Reason` -> The reason of the report (Often should contain proof).<br>
+**Example Request**:
+```SQL
+https://api.discordbans.com/addReport
+
+POST Params:
+  Id=87166524837613568
+  Type=User
+  Reason=Testing
+```
+**Example Response**:
+```json
+{
+  "uuid": "d963d033-2296-496a-91ff-263dde9ee629",
+  "reported": "87166524837613568",
+  "submitter": "87166524837613568",
+  "reason": "Testing",
+  "type": "USER",
+  "state": "WAITING",
+  "severity": "NONE"
+}
+```
