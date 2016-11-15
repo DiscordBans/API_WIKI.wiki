@@ -43,9 +43,11 @@ Below a list of the endpoints, their descriptions, parameters and responses.
 &nbsp; [**R**] `Type` -> The type of the id (Either `Guild` or `User`).<br>
 &nbsp; [**O**] `State` -> The state of the report (Can be: `Approved`, `Waiting` or `Denied`)<br>
 &nbsp; [**O**] `Severity` -> The severity it got (Can be: `Highest`, `High`, `Normal`, `Low` or `None`)<br>
-**Example Request**:<br>
-`https://api.discordbans.com/getReports?Id=87166524837613568&Type=User&State=Approved&Severity=Highest`<br>
-**Example Response**:
+**Example Request**:
+```
+https://api.discordbans.com/getReports?Id=87166524837613568&Type=User&State=Approved&Severity=Highest
+```
+<br>**Example Response**:
 ```json
 [
   {
