@@ -70,7 +70,7 @@ https://api.discordbans.com/getReports?Id=87166524837613568&Type=User&State=Appr
 ***
 
 ### /addReport
-**Description**: This endpoint is used to add a report.
+**Description**: This endpoint is used to add a report.<br>
 **Request Type**: **POST**<br>
 **Arguments**: [**R**] = Required | [**O**] = Optional<br>
 &nbsp; [**R**] `Id` -> A Discord Id for the user or guild you want to look up.<br>
