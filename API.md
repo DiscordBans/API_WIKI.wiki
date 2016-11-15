@@ -12,7 +12,7 @@ Below a list of the endpoints, their descriptions, parameters and responses.
 &nbsp; [**R**] `Id` -> A Discord Id for the user or guild you want to look up.<br>
 &nbsp; [**R**] `Type` -> The type of the id (Either `Guild` or `User`).<br>
 **Example Request**:
-```http
+```SQL
 https://api.discordbans.com/isBanned?Id=87166524837613568&Type=User
 ```
 **Example Response**:
@@ -47,7 +47,7 @@ https://api.discordbans.com/isBanned?Id=87166524837613568&Type=User
 &nbsp; [**O**] `State` -> The state of the report (Can be: `Approved`, `Waiting` or `Denied`)<br>
 &nbsp; [**O**] `Severity` -> The severity it got (Can be: `Highest`, `High`, `Normal`, `Low` or `None`)<br>
 **Example Request**:
-```http
+```SQL
 https://api.discordbans.com/getReports?Id=87166524837613568&Type=User&State=Approved&Severity=Highest
 ```
 **Example Response**:
