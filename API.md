@@ -21,19 +21,19 @@ https://api.discordbans.com/isBanned?Id=87166524837613568&Type=User
 **Example Response**:
 ```json
 {
-  "Id": "87166524837613568",
-  "Type": "User",
-  "Banned": false,
-  "ValidReports": 1,
-  "Severity": 4,
-  "Entries": [
+  "id": "87166524837613568",
+  "type": "USER",
+  "banned": false,
+  "valid_reports": 1,
+  "severity": 4,
+  "entries": [
     {
-      "UUID": "3a308d62-9b68-4962-b00f-f6e3b0bf0fb5",
-      "Reported": "87166524837613568",
-      "Reason": "Testing the API too much",
-      "Admin": "145783251582189568",
-      "State": "Approved",
-      "Severity": "HIGHEST"
+      "uuid": "3a308d62-9b68-4962-b00f-f6e3b0bf0fb5",
+      "reported": "87166524837613568",
+      "reason": "Testing the API too much",
+      "admin": "145783251582189568",
+      "state": "APPROVED",
+      "severity": "HIGHEST"
     }
   ]
 }
@@ -61,7 +61,7 @@ https://api.discordbans.com/getReports?Id=87166524837613568&Type=User&State=Appr
     "Reported": "87166524837613568",
     "Reason": "Testing the API too much",
     "Admin": "145783251582189568",
-    "State": "Approved",
+    "State": "APPROVED",
     "Severity": "HIGHEST"
   }
 ]
