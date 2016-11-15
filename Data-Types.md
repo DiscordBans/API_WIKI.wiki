@@ -33,3 +33,7 @@ The following data types are only used on replies coming from the API.
 ### Banned:
 **Description**: This field represents the current state of a user/guild and is assigned based on the **WARMTH** level of that id.<br>
 **Possible Values**: `true` or `false`. (This is a boolean).
+
+### Submitter:
+**Description**: This field contains the user id of the person who created the report, 99% of the time this will be the id of the API-key owner. Reports made from the website will have this changed to the respective reporting user id. Please note that this field is hidden and will only appear when you create a report.<br>
+**Possible Values**: Discord Snowflake Id
