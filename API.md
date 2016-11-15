@@ -1,5 +1,8 @@
 //TODO: Bla bla bla and how 2 get key
 
+Temp testing key: `36e6cd13264d42189f58e7d147d8342b`. (Send a cookie called API with that as the value).
+Will be changed to HEADER (API) later.
+
 ## Endpoints
 Below a list of the endpoints, their descriptions, parameters and responses.
 
