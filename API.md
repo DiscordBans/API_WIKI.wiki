@@ -47,7 +47,7 @@ Below a list of the endpoints, their descriptions, parameters and responses.
 ```
 https://api.discordbans.com/getReports?Id=87166524837613568&Type=User&State=Approved&Severity=Highest
 ```
-<br>**Example Response**:
+**Example Response**:
 ```json
 [
   {
