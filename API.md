@@ -8,6 +8,7 @@ Below a list of the endpoints, their descriptions, parameters and responses.
 ### /isBanned
 **Description**: Main endpoint, will return a JSONObject pointing out if the user is globally banned.<br>
 **Request Type**: **GET**<br>
+**ADMIN ENDPOINT**: No.
 **Arguments**: [**R**] = Required | [**O**] = Optional<br>
 &nbsp; [**R**] `Id` -> A Discord Id for the user or guild you want to look up.<br>
 &nbsp; [**R**] `Type` -> The type of the id (Either `Guild` or `User`).<br>
@@ -39,6 +40,7 @@ https://api.discordbans.com/isBanned?Id=87166524837613568&Type=User
 ### /getReports
 **Description**: This endpoint will return a JSONArray containing all reports for that id.
 **Request Type**: **GET**<br>
+**ADMIN ENDPOINT**: No.
 **Arguments**: [**R**] = Required | [**O**] = Optional<br>
 &nbsp; [**R**] `Id` -> A Discord Id for the user or guild you want to look up.<br>
 &nbsp; [**R**] `Type` -> The type of the id (Either `Guild` or `User`).<br>
@@ -65,6 +67,7 @@ https://api.discordbans.com/getReports?Id=87166524837613568&Type=User&State=Appr
 ### /addReport
 **Description**: This endpoint is used to add a report.<br>
 **Request Type**: **POST**<br>
+**ADMIN ENDPOINT**: No.
 **Arguments**: [**R**] = Required | [**O**] = Optional<br>
 &nbsp; [**R**] `Id` -> A Discord Id for the user or guild you want to look up.<br>
 &nbsp; [**R**] `Type` -> The type of the id (Either `Guild` or `User`).<br>
@@ -88,5 +91,39 @@ POST Params:
   "type": "USER",
   "state": "WAITING",
   "severity": "NONE"
+}
+```
+
+### /updateReport
+**Description**: This endpoint is used to update reports.<br>
+**Request Type**: **POST**<br>
+**ADMIN ENDPOINT**: Yes.
+**Arguments**: [**R**] = Required | [**O**] = Optional<br>
+&nbsp; [**R**] `UUID` -> The report's UUID.<br>
+&nbsp; [**O**] `Reason` -> The new reason of the report (Often should contain proof).<br>
+&nbsp; [**O**] `Severity` -> The new severity of the report.<br>
+&nbsp; [**O**] `State` -> The new state of the report.<br>
+**Example Request**:
+```SQL
+https://api.discordbans.com/updateReport
+
+POST Params:
+  UUID=3a308d62-9b68-4962-b00f-f6e3b0bf0fb5
+  Reason=Testing the testuid
+  Severity=HIGHEST
+  State=APPROVED
+```
+**Example Response**:
+```json
+{
+  "Id": "1",
+  "UUID": "3a308d62-9b68-4962-b00f-f6e3b0bf0fb5",
+  "Submitter": "119482224713269248",
+  "Reported": "87166524837613568",
+  "Reason": "Testing the testuid",
+  "Admin": "145783251582189568",
+  "State": "APPROVED",
+  "Severity": "HIGHEST",
+  "Type": "USER"
 }
 ```
