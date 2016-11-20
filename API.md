@@ -93,15 +93,15 @@ https://api.discordbans.com/addReport
 POST Params:
   Id=87166524837613568
   Type=User
-  Reason=Testing
+  Reason=Testing the testuid
 ```
 **Example Response**:
 ```json
 {
-  "uuid": "d963d033-2296-496a-91ff-263dde9ee629",
+  "uuid": "55d200dd-8913-4056-ac25-b23e8b7df356",
   "reported": "87166524837613568",
   "submitter": "87166524837613568",
-  "reason": "Testing",
+  "reason": "Testing the testuid",
   "type": "USER",
   "state": "WAITING",
   "severity": "NONE"
