@@ -14,11 +14,14 @@ Below a list of the endpoints, their descriptions, parameters and responses.
 &nbsp; [**R**] `Type` -> The type of the id (Either `Guild` or `User`).<br>
 **Example Request**:
 ```SQL
-https://api.discordbans.com/isBanned
+GET https://api.discordbans.com/isBanned
+
+HEADERS:
+  API=your_api_key
 
 GET Params:
-  ?Id=87166524837613568
-  &Type=User
+  id=87166524837613568
+  type=User
 ```
 **Example Response**:
 ```json
@@ -54,13 +57,16 @@ GET Params:
 &nbsp; [**O**] `Severity` -> The severity it got (Can be: `Highest`, `High`, `Normal`, `Low` or `None`)<br>
 **Example Request**:
 ```SQL
-https://api.discordbans.com/getReports
+GET https://api.discordbans.com/getReports
+
+HEADERS:
+  API=your_api_key
 
 GET Params:
-  ?Id=87166524837613568
-  &Type=User
-  &State=Approved
-  &Severity=Highest
+  id=87166524837613568
+  type=User
+  state=Approved
+  severity=Highest
 ```
 **Example Response**:
 ```json
@@ -88,7 +94,10 @@ GET Params:
 &nbsp; [**R**] `Reason` -> The reason of the report (Often should contain proof).<br>
 **Example Request**:
 ```SQL
-https://api.discordbans.com/addReport
+POST https://api.discordbans.com/addReport
+
+HEADERS:
+  API=your_api_key
 
 POST Params:
   Id=87166524837613568
@@ -121,7 +130,10 @@ POST Params:
 &nbsp; [**O**] `State` -> The new state of the report.<br>
 **Example Request**:
 ```SQL
-https://api.discordbans.com/updateReport
+POST https://api.discordbans.com/updateReport
+
+HEADERS:
+  API=your_api_key
 
 POST Params:
   UUID=3a308d62-9b68-4962-b00f-f6e3b0bf0fb5
