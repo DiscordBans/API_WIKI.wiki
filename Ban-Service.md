@@ -1,5 +1,12 @@
 This page contains documentation for all endpoints under the `/bans` path.<br/><br/>
-**Note**: All requests need a valid Token on the Authorization header. If you don't know how to get one, click [here]().
+**Note**: All requests need a valid Token on the Authorization header. If you don't know how to get one, click [here]().<br/>
+
+**Current Endpoints**:
+
+| Path       | Method | Service Description            |
+|------------|--------|--------------------------------|
+| /bans/{id} | GET    | Returns info for a ban.        |
+| /bans      | POST   | Registers a ban in the system. |
 
 ## GET - /bans/{id}
 **Description**: Returns info for a ban.<br/>
