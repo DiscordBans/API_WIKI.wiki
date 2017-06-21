@@ -1,4 +1,3 @@
-# Ban Service
 This page contains documentation for all endpoints under the `/bans` path.<br/><br/>
 **Note**: All requests need a valid Token on the Authorization header. If you don't know how to get one, click [here]().
 
