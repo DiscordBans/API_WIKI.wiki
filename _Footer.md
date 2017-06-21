@@ -1,1 +1,1 @@
-Copyright (C) DiscordBans, 2016-2017
+Copyright (C) (DiscordBans)[https://discordbans.com/], 2016-2017
