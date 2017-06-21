@@ -1,14 +1,12 @@
 # DiscordBans
 * [Home][home]
-
-# API
-* [API][apidocs]
-* [Data Types][dtypes]
+* [API][api]
 
 # Endpoints
-* (bans)[https://github.com/Fabricio20/DiscordBans/wiki/Ban-Service]
-* (users)[https://github.com/Fabricio20/DiscordBans/wiki/User-Service]
+* [/bans][bans]
+* [/users][users]
 
 [home]: https://github.com/Fabricio20/DiscordBans/wiki
-[apidocs]: https://github.com/Fabricio20/DiscordBans/wiki/API
-[dtypes]: https://github.com/Fabricio20/DiscordBans/wiki/Data-Types
+[api]: https://github.com/Fabricio20/DiscordBans/wiki/API
+[bans]: https://github.com/Fabricio20/DiscordBans/wiki/Ban-Service
+[users]: https://github.com/Fabricio20/DiscordBans/wiki/User-Service
