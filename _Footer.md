@@ -1,0 +1,1 @@
+Copyright (C) DiscordBans, 2016-2017
