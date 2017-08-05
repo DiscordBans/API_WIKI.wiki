@@ -38,10 +38,11 @@ id - The Snowflake Id of the user.
                 "id": 141555945586163712
             },
             "reason": "Testing",
+            "admin": 250758034551341056,
             "status": "TRUSTED",
             "timestamp": {
-                "text": "2017-06-22 06:29:00.0",
-                "millis": 1498080540000
+                "text": "2017-08-05 12:25:59.0",
+                "millis": 1501950359000
             }
         }
     ],
@@ -67,10 +68,11 @@ id - The Snowflake Id of the user.
             "id": 141555945586163712
         },
         "reason": "Testing",
+        "admin": 250758034551341056,
         "status": "TRUSTED",
         "timestamp": {
-            "text": "2017-06-22 06:29:00.0",
-            "millis": 1498080540000
+            "text": "2017-08-05 12:25:59.0",
+            "millis": 1501950359000
         }
     }
 ]
