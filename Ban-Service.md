@@ -31,6 +31,10 @@ id - The Snowflake Id of the ban.
         "id": "119482224713269248",
         "name": "LewdBot"
     },
+    "admin": {
+    	"id": "87166524837613568",
+    	"name": "Fabricio20"
+    },
     "guild": {
         "id": "141555945586163712",
         "name": "LewdBot-guild"
